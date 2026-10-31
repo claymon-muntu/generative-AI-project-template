@@ -1,0 +1,4 @@
+{"id": "refund-window", "question": "How many days do customers have to request a refund?", "must_include": ["30 days"], "expect_answerable": true}
+{"id": "express-shipping", "question": "How long does express shipping take?", "must_include": ["two business days"], "expect_answerable": true}
+{"id": "support-hours", "question": "What hours does the support team answer tickets?", "must_include": ["9am"], "expect_answerable": true}
+{"id": "out-of-scope", "question": "Who founded the Roman empire?", "must_include": [], "expect_answerable": false}
