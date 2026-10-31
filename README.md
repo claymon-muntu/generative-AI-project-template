@@ -1,5 +1,7 @@
 # GenAI Project Template
 
+[![CI](https://github.com/claymon-muntu/generative-AI-project-template/actions/workflows/ci.yml/badge.svg)](https://github.com/claymon-muntu/generative-AI-project-template/actions/workflows/ci.yml)
+
 A starting point for generative AI projects in Python: grounded answers from your own documents, tool-using agents, regression evals and tracing. It runs offline straight after cloning, so you can see it work before you add an API key.
 
 ## Quick start
@@ -7,6 +9,8 @@ A starting point for generative AI projects in Python: grounded answers from you
 You need [uv](https://docs.astral.sh/uv/).
 
 ```bash
+git clone https://github.com/claymon-muntu/generative-AI-project-template.git
+cd generative-AI-project-template
 cp .env.example .env        # starts in offline mode, no API key needed
 uv sync --all-extras
 uv run genai ingest         # index the documents in data/raw
